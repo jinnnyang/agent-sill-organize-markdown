@@ -19,6 +19,7 @@ Use the document's content and purpose to classify it into one of the following 
   - `26_Readings`
   - `27_Tutorials`
   - `28_Specifications`
+  - `29_Papers` (学术论文): Academic papers and pre-prints.
 
 - **`30_Projects` (行动项目)**: Tasks with a defined goal and deadline.
   - `31_Work`: Sub-folders for specific work projects.
@@ -31,7 +32,6 @@ Use the document's content and purpose to classify it into one of the following 
   - `42_Blockchain`: Technical documents related to blockchain and cryptocurrency.
     - `Wallets`: Technology, security, and implementation of crypto wallets.
     - `DeFi`: Decentralized Finance protocols, API trading, and smart contract interaction.
-  - `43_Machine_Learning`
   - `43_Machine_Learning`
   - `44_Prompt_Engineering`
   - `45_Snippets`

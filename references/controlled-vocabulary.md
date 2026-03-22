@@ -23,12 +23,15 @@ When renaming a file, the `document_type` part of the name MUST be chosen from t
   - Draft (文稿)
   - Notes (笔记)
   - Snippet (片段)
+  - Analysis (分析)
 
 - **Reference & Input (资料与输入)**
   - Tutorial (教程)
-  - Research_Paper (研报)
+  - Paper (论文)
   - Book (书籍)
   - Manual (说明书)
+  - Specification (规范)
+  - Bookmark (书签)
   - Asset (素材)
   - Cheatsheet (速查表)
   - Guide (指南)

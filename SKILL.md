@@ -7,6 +7,15 @@ description: Acts as a digital librarian to process a Markdown file by adding me
 
 This skill automates the organization of a single Markdown document, acting like a meticulous librarian. It follows a strict, multi-step workflow to ensure every document is correctly processed, cataloged, and stored.
 
+**When to use:**
+- When you need to organize a single Markdown file.
+- When you want to add standardized metadata to a document.
+- When you need to move a file to a directory based on its content.
+
+**When NOT to use:**
+- When you need to process multiple files at once.
+- When the file is not a Markdown file (`.md`).
+
 **Workflow:**
 
 You MUST follow these steps sequentially. Do not skip any step.
@@ -16,16 +25,15 @@ You MUST follow these steps sequentially. Do not skip any step.
 
 **Step 2: Generate Metadata**
 - Read the content of the target document.
-- Read the metadata template from [`metadata-template.md`](./metadata-template.md).
+- Read the metadata template from [`references/metadata-template.md`](./references/metadata-template.md).
 - Using the document's content and its language, generate the following metadata fields:
     - `title`: A clear and understandable title for the document.
     - `description`: A concise, one-paragraph summary of the document's content.
     - `tags`: A list of 3 to 5 relevant tags. These tags should be short, descriptive, and aim to reduce ambiguity about the document's topic.
     - `author`: Determine the author based on these rules:
-        - If you, the agent, generated the document, set `author` to "agent".
-        - If the user indicates they wrote it, set `author` to "user".
-        - If the content was pasted from a web source, use the source URL as the `author`.
-        - **If you cannot determine the author, you MUST ask the user for clarification.**
+        - If the content contains a source URL, set `author` to that URL.
+        - If the user explicitly states they are the author, set `author` to "user".
+        - In all other cases, default the `author` to "agent".
     - `update`: The timestamp of when the file was last processed. Use the format `YYYY-MM-DD HH:MM:SS`.
 
 **Step 3: Prepend Metadata to Document**
@@ -34,7 +42,7 @@ You MUST follow these steps sequentially. Do not skip any step.
 
 **Step 4: Classify the Document**
 - Analyze the full content of the modified document.
-- Read the classification rules from [`classification-rules.md`](./classification-rules.md).
+- Read the classification rules from [`references/classification-rules.md`](./references/classification-rules.md).
 - Based on the rules, determine the most appropriate "abstract" destination path for the file (e.g., `30_Projects/31_Work/`).
 - This classification is a logical step; the physical directory may not exist yet.
 
@@ -45,7 +53,7 @@ You MUST follow these steps sequentially. Do not skip any step.
 - Keep track of the new file path for the next step.
 
 **Step 6: Rename the Document**
-- Read the controlled vocabulary from [`controlled-vocabulary.md`](./controlled-vocabulary.md).
+- Read the controlled vocabulary from [`references/controlled-vocabulary.md`](./references/controlled-vocabulary.md).
 - Construct a new filename using the following template:
   `YYYYMMDD_文档类型_核心标题_版本号#标签@人物&备注.扩展名`
 - **Field determination:**
