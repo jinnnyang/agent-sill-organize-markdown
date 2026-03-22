@@ -28,7 +28,10 @@ Use the document's content and purpose to classify it into one of the following 
 
 - **`40_Knowledge` (知识金库)**: Internally generated knowledge with a medium update frequency. The `author` in the metadata is typically 'user' or 'agent'. The content is meant to be modified. Subdirectories are based on the knowledge domain, and documents should represent atomic knowledge.
   - `41_Finance`
-  - `42_Mathematics`
+  - `42_Blockchain`: Technical documents related to blockchain and cryptocurrency.
+    - `Wallets`: Technology, security, and implementation of crypto wallets.
+    - `DeFi`: Decentralized Finance protocols, API trading, and smart contract interaction.
+  - `43_Machine_Learning`
   - `43_Machine_Learning`
   - `44_Prompt_Engineering`
   - `45_Snippets`
